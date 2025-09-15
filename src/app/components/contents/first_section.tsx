@@ -32,20 +32,20 @@ function Divider({ className = "" }: { className?: string }) {
 export default function FirstSection() {
 
     return (
-        <section className="w-full px-8 lg:px-56 pt-14 lg:pt-32 flex flex-col items-center text-center">
-            <p className="text-3xl lg:text-7xl font-semibold leading-[120%]">
+        <section className="w-full px-8 md:px-56 pt-14 md:pt-32 flex flex-col items-center text-center">
+            <p className="text-3xl md:text-7xl font-semibold leading-[120%]">
                 {HOME_PAGE_FIRST_SECTION_1[0]} {HOME_PAGE_FIRST_SECTION_1[1]} {HOME_PAGE_FIRST_SECTION_1[2]}
             </p>
-            <Divider className="h-6 lg:h-8" />
-            <p className="font-poppins text-base lg:text-2xl font-normal text-[#525252] leading-[150%]">
+            <Divider className="h-6 md:h-8" />
+            <p className="font-poppins text-base md:text-2xl font-normal text-[#525252] leading-[150%]">
                 {HOME_PAGE_FIRST_SECTION_2[0]}
-                <span className="hidden lg:inline" aria-hidden="true"><br /></span>
-                <span className="lg:hidden" aria-hidden="true"> </span>
+                <span className="hidden md:inline" aria-hidden="true"><br /></span>
+                <span className="md:hidden" aria-hidden="true"> </span>
                 {HOME_PAGE_FIRST_SECTION_2[1]}
             </p>
-            <Divider className="h-10 lg:h-14" />
+            <Divider className="h-10 md:h-14" />
             <RegisterButtonHomePageFirstSection />
-            <Divider className="h-6 lg:h-0" />
+            <Divider className="h-6 md:h-0" />
             {/* <Mockup /> */}
         </section>
     );
